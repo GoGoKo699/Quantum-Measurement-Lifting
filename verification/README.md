@@ -23,9 +23,9 @@ The full-channel implementation constructs the routing tensor directly from sing
 
 The rank choices are: dimension two, ranks 1+1 and 2; dimension three, ranks 1+2 and 1+1+1; dimension four, ranks 1+3, 2+2, 1+1+2, 1+1+1+1 and 4. One-outcome cases test the construction's consistency only; the lower-bound theorem excludes them.
 
-The numerical tolerance is $2\times10^{-11}$. The documented run's largest full-channel Choi residual was below $5\times10^{-16}$, and its largest isometry residual was below $4\times10^{-16}$. Last-bit values may differ across platforms. Expected output ends with `PASS: all local checks`; this is not an assertion about future runs.
+The numerical tolerance is $`2\times10^{-11}`$. The documented run's largest full-channel Choi residual was below $`5\times10^{-16}`$, and its largest isometry residual was below $`4\times10^{-16}`$. Last-bit values may differ across platforms. Expected output ends with `PASS: all local checks`; this is not an assertion about future runs.
 
-The approximate-lifting script enumerates all triples of binomial calibration counts for two qubit orientations at $N=36,72,144,288$. For each triple, it constructs the labelled Choi blocks of the known square-root circuit, including the fallback for a nonphysical estimate. It compares the averaged channel and the target on the normalized maximally entangled input. A separate check integrates the posterior Choi rays on the circle, then verifies their spectral deficit for a range of concentrations. The full theorem uses the analytic diamond bound and the recordwise argument in [approximate lifting](../science/approximate-lifting.md).
+The approximate-lifting script enumerates all triples of binomial calibration counts for two qubit orientations at $`N=36,72,144,288`$. For each triple, it constructs the labelled Choi blocks of the known square-root circuit, including the fallback for a nonphysical estimate. It compares the averaged channel and the target on the normalized maximally entangled input. A separate check integrates the posterior Choi rays on the circle, then verifies their spectral deficit for a range of concentrations. The full theorem uses the analytic diamond bound and the recordwise argument in [approximate lifting](../science/approximate-lifting.md).
 
 ## Analytical review boundary
 

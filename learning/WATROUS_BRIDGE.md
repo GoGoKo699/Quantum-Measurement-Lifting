@@ -17,7 +17,7 @@ Section 7.1 supplies the permutation-group action. The [construction](../science
 
 ## Convention dictionary
 
-Watrous writes the adjoint as $A^*$. Here it is $A^\dagger$; $\overline A$ means entrywise conjugation and $A^T$ means transpose. A measurement effect denoted $\mu(a)$ in the textbook is $P_a$ for a PVM or $E_a$ for a general POVM here. A textbook instrument component $\Phi_a$ becomes the accepted map $\mathcal S_{P,a}$, including its success weight.
+Watrous writes the adjoint as $`A^*`$. Here it is $`A^\dagger`$; $`\overline A`$ means entrywise conjugation and $`A^T`$ means transpose. A measurement effect denoted $`\mu(a)`$ in the textbook is $`P_a`$ for a PVM or $`E_a`$ for a general POVM here. A textbook instrument component $`\Phi_a`$ becomes the accepted map $`\mathcal S_{P,a}`$, including its success weight.
 
 Our output-first vectorization agrees with the tensor ordering in the textbook's Choi representation:
 
@@ -27,7 +27,7 @@ Our output-first vectorization agrees with the tensor ordering in the textbook's
 J(A \cdot A^\dagger)=\mathrm{vec}(A)\mathrm{vec}(A)^\dagger.
 ```
 
-There is no $1/d$ normalization in $J$. The normalized maximally entangled input would produce $J/d$ instead. In particular, a rank-$r_a$ projector has vectorization norm squared $r_a$, while its one-Kraus map has Choi rank one. Projector rank and Choi rank answer different questions.
+There is no $`1/d`$ normalization in $`J`$. The normalized maximally entangled input would produce $`J/d`$ instead. In particular, a rank-$`r_a`$ projector has vectorization norm squared $`r_a`$, while its one-Kraus map has Choi rank one. Projector rank and Choi rank answer different questions.
 
 ## The missing steps, supplied by the project
 

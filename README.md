@@ -2,7 +2,7 @@
 
 **How many uses of a destructive detector are needed to recover a measurement's quantum state update?**
 
-An unknown projective measurement on a $d$-dimensional system consumes its input and returns a classical label. This project constructs its canonical Lüders instrument: on a heralded success, outcome $a$ applies the full projector $P_a$ to the data, preserving coherence within degenerate eigenspaces and correlations with a reference.
+An unknown projective measurement on a $`d`$-dimensional system consumes its input and returns a classical label. This project constructs its canonical Lüders instrument: on a heralded success, outcome $`a`$ applies the full projector $`P_a`$ to the data, preserving coherence within degenerate eigenspaces and correlations with a reference.
 
 ## Main result
 
@@ -12,7 +12,7 @@ For every nontrivial fixed rank partition, the exact universal query threshold i
 N_{\min}=d.
 ```
 
-The lower bound allows arbitrary causal adaptation and quantum memory. A parallel construction with $d$ ordinary destructive calls attains
+The lower bound allows arbitrary causal adaptation and quantum memory. A parallel construction with $`d`$ ordinary destructive calls attains
 
 ```math
 \mathcal S_{P,a}(\rho)=p(P)P_a\rho P_a,
@@ -20,21 +20,21 @@ The lower bound allows arbitrary causal adaptation and quantum memory. A paralle
 p(P)=\frac{1}{d r_{\max}(P)},
 ```
 
-where $r_{\max}(P)$ is the largest projector rank. The protocol needs neither the unknown basis nor the ranks. A fixed-normalization version gives the same coefficient $1/d^2$ for every rank partition. These probabilities are attained values, not claimed global optima.
+where $`r_{\max}(P)`$ is the largest projector rank. The protocol needs neither the unknown basis nor the ranks. A fixed-normalization version gives the same coefficient $`1/d^2`$ for every rank partition. These probabilities are attained values, not claimed global optima.
 
 | Question | Supported result | Full account |
 |---|---|---|
 | Can classical-output access supply the quantum update? | An antisymmetric state and coherent routing give an exact heralded instrument | [Construction](science/construction.md) |
 | Can adaptation use fewer calls? | No nonzero exact universal success below the dimension threshold, even for binary measurements | [Converse](science/converse.md) |
 | What changes for full-rank effects? | Varying canonical update rays cannot be lifted exactly by any finite-call processor | [Exactness boundary](science/boundaries.md) |
-| How well can we approximate the update of a noisy detector? | At fixed full-rank noise the worst-case diamond error is $\Theta(1/N)$, even allowing arbitrarily rare heralding | [Approximate lifting](science/approximate-lifting.md) |
+| How well can we approximate the update of a noisy detector? | At fixed full-rank noise the worst-case diamond error is $`\Theta(1/N)`$, even allowing arbitrarily rare heralding | [Approximate lifting](science/approximate-lifting.md) |
 | What is preserved inside a degenerate sector? | The complete projected state, rather than fine-basis dephasing | [Worked examples](learning/WORKED_EXAMPLE.md) |
 
 The supplied detector need not physically use the Lüders update. The target is the canonical instrument determined by its effects, not reconstruction of inaccessible internal back-action.
 
 ## Lift a full-rank detector
 
-Use $N$ calls to the detector on known probe states. Reconstruct its effects from the outcome frequencies, then implement their square-root instrument with a known unitary and a measured label ancilla. The unknown input stays untouched during calibration. The compiled circuit returns a label and quantum output on every run. Averaging over the calibration record gives a reference-sensitive error of order $1/N$ for fixed dimension and a positive spectral margin. On a fixed full-rank unitary orbit with a nonscalar effect, the matching converse applies even to adaptive processors with quantum memory and vanishing success probability. See the [qubit circuit and example](learning/WORKED_EXAMPLE.md#binary-noisy-detector).
+Use $`N`$ calls to the detector on known probe states. Reconstruct its effects from the outcome frequencies, then implement their square-root instrument with a known unitary and a measured label ancilla. The unknown input stays untouched during calibration. The compiled circuit returns a label and quantum output on every run. Averaging over the calibration record gives a reference-sensitive error of order $`1/N`$ for fixed dimension and a positive spectral margin. On a fixed full-rank unitary orbit with a nonscalar effect, the matching converse applies even to adaptive processors with quantum memory and vanishing success probability. See the [qubit circuit and example](learning/WORKED_EXAMPLE.md#binary-noisy-detector).
 
 ## Read and learn
 
@@ -57,7 +57,7 @@ The [verification guide](verification/README.md) explains the finite checks. The
 
 ## Scope
 
-The exact onset uses ideal memoryless PVMs, known quantum controls and a singlet. For $d=2^n$, that query count is exponential in the number of input qubits. Exact-protocol failure can consume the input. The optimal exact success probability and joint dependence of approximate error on dimension and detector noise remain open.
+The exact onset uses ideal memoryless PVMs, known quantum controls and a singlet. For $`d=2^n`$, that query count is exponential in the number of input qubits. Exact-protocol failure can consume the input. The optimal exact success probability and joint dependence of approximate error on dimension and detector noise remain open.
 
 ## Purpose and contact
 
