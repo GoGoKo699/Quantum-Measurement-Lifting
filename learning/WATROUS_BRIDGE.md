@@ -24,7 +24,7 @@ Our output-first vectorization agrees with the tensor ordering in the textbook's
 ```math
 \mathrm{vec}(A)=\sum_{b,x}A_{bx}|b\rangle|x\rangle,
 \qquad
-J(A\,\cdot\,A^\dagger)=\mathrm{vec}(A)\mathrm{vec}(A)^\dagger.
+J(A \cdot A^\dagger)=\mathrm{vec}(A)\mathrm{vec}(A)^\dagger.
 ```
 
 There is no $1/d$ normalization in $J$. The normalized maximally entangled input would produce $J/d$ instead. In particular, a rank-$r_a$ projector has vectorization norm squared $r_a$, while its one-Kraus map has Choi rank one. Projector rank and Choi rank answer different questions.

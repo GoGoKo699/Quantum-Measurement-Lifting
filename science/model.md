@@ -29,9 +29,9 @@ This target is determined by the measurement effects. It does not identify a phy
 **Theorem.** Fix any rank partition with at least two positive parts. Universal exact lifting over its complete unitary orbit requires $N\ge d$, even with arbitrary causal adaptation and coherent memory. A rank-oblivious parallel protocol uses $d$ ordinary calls and achieves
 
 ```math
-p(P)=\frac{1}{d\,r_{\max}(P)},
+p(P)=\frac{1}{d r_{\max}(P)},
 \qquad
-r_{\max}(P)=\max_a\mathrm{rank}\,P_a.
+r_{\max}(P)=\max_a\mathrm{rank}(P_a).
 ```
 
 A fixed-normalization version instead achieves $p=1/d^2$ for every PVM. Thus $N_{\min}=d$ for every nontrivial fixed rank partition, including every binary partition. The lower bound still holds when the ranks are known; the construction does not require them. A one-outcome PVM is the identity instrument and needs zero calls.
@@ -48,6 +48,6 @@ For a matrix $A$ from input to output, define
 J(\Phi)=\sum_{x,y}\Phi(|x\rangle\langle y|)\otimes|x\rangle\langle y|.
 ```
 
-Output is the first tensor factor. Choi matrices are unnormalized: a channel with $d$-dimensional input has Choi trace $d$. For a one-Kraus map, $J(A\,\cdot\,A^\dagger)=\mathrm{vec}(A)\mathrm{vec}(A)^\dagger$. Therefore an accepted Lüders branch has Choi rank one even if $P_a$ has rank greater than one. The branch Choi trace is $p(P)\mathrm{rank}\,P_a$, not the total success probability.
+Output is the first tensor factor. Choi matrices are unnormalized: a channel with $d$-dimensional input has Choi trace $d$. For a one-Kraus map, $J(A \cdot A^\dagger)=\mathrm{vec}(A)\mathrm{vec}(A)^\dagger$. Therefore an accepted Lüders branch has Choi rank one even if $P_a$ has rank greater than one. The branch Choi trace is $p(P)\mathrm{rank}(P_a)$, not the total success probability.
 
 We use $A^\dagger$ for adjoint, $A^T$ for transpose and $\overline A$ for entrywise conjugation. These distinctions are essential in the cofactor proof. The [Watrous bridge](../learning/WATROUS_BRIDGE.md) gives the source-to-project dictionary.

@@ -52,13 +52,13 @@ This identity holds for singular matrices as well. Define $D_a$ as the diagonal 
 A^T P_a=D_aA^T.
 ```
 
-Expanding the singlet permutations in routing branch $k$ gives the outer product of the $k$th cofactor column with the $k$th row of $A^T$, divided by $\sqrt{d\,d!}$. The routing phase above supplies precisely the cofactor sign. Applying the control bra therefore gives
+Expanding the singlet permutations in routing branch $k$ gives the outer product of the $k$th cofactor column with the $k$th row of $A^T$, divided by $\sqrt{d(d!)}$. The routing phase above supplies precisely the cofactor sign. Applying the control bra therefore gives
 
 ```math
 \begin{aligned}
 K_{\mathbf j,a}
-&=\frac{C(A)D_aA^T}{\sqrt{d\,d!\,R}}\\
-&=\frac{\det(A)}{\sqrt{d\,d!\,R}}P_a.
+&=\frac{C(A)D_aA^T}{\sqrt{d(d!)R}}\\
+&=\frac{\det(A)}{\sqrt{d(d!)R}}P_a.
 \end{aligned}
 ```
 
@@ -77,7 +77,7 @@ With $R=d$, every surviving history has the same normalization. Summing their sq
 With $R=\max_a n_a$, every surviving history contains each basis vector once. Its coarse counts equal the unknown ranks, so $R=r_{\max}(P)$ on those histories. The same sum gives
 
 ```math
-\mathcal S_{P,a}(\rho)=\frac1{d\,r_{\max}(P)}P_a\rho P_a.
+\mathcal S_{P,a}(\rho)=\frac1{d r_{\max}(P)}P_a\rho P_a.
 ```
 
 The rule uses observed counts and never needs supplied ranks or a separate estimation stage. It is valid even on nonsurviving histories. The success coefficient is common to all outcomes, so conditioning on success does not distort their relative Born probabilities.

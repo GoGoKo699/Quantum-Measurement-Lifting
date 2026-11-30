@@ -17,7 +17,7 @@ The lower bound allows arbitrary causal adaptation and quantum memory. A paralle
 ```math
 \mathcal S_{P,a}(\rho)=p(P)P_a\rho P_a,
 \qquad
-p(P)=\frac{1}{d\,r_{\max}(P)},
+p(P)=\frac{1}{d r_{\max}(P)},
 ```
 
 where $r_{\max}(P)$ is the largest projector rank. The protocol needs neither the unknown basis nor the ranks. A fixed-normalization version gives the same coefficient $1/d^2$ for every rank partition. These probabilities are attained values, not claimed global optima.

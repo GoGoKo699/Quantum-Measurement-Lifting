@@ -19,10 +19,10 @@ For an accepted label $a$, complete-map exactness gives
 
 The right side has rank at most one. For any vector orthogonal to $\mathrm{vec}(P_a)$, its quadratic form on the left is a sum of nonnegative squared overlaps, so every overlap must vanish. Thus each history satisfies $K_h(U)=c_h(U)P_a(U)$, also at points where the accepted map vanishes.
 
-Because $r_a=\mathrm{Tr}\,P_a$ is fixed and positive, the proportionality scalar can be chosen as the polynomial
+Because $r_a=\mathrm{Tr}(P_a)$ is fixed and positive, the proportionality scalar can be chosen as the polynomial
 
 ```math
-c_h(Z)=\frac{\mathrm{Tr}\,K_h(Z)}{r_a}.
+c_h(Z)=\frac{\mathrm{Tr}(K_h(Z))}{r_a}.
 ```
 
 This step controls its degree. No assumption that the success probability is constant on the unitary orbit is needed.
@@ -38,7 +38,7 @@ Put $T=Z^T$. On the unitary group, $T=U^\dagger$ and $P_a=T^{-1}E_aT$. Therefore
 Both sides are polynomial matrices in the entries of $T$. To extend (1) beyond unitaries, take a real basis $H_1,\ldots,H_{d^2}$ of Hermitian matrices; it is also a complex basis of all matrices. A complex polynomial vanishing on unitaries makes
 
 ```math
-F\!\left(\exp\!\left(i\sum_j z_jH_j\right)\right)
+F\left(\exp\left(i\sum_j z_jH_j\right)\right)
 ```
 
 vanish for real $z$ near zero. Repeated application of the one-variable holomorphic identity theorem extends this to complex $z$ near zero. The exponential parametrization has invertible complex derivative at zero, so its image contains a complex-open neighborhood of identity. The polynomial is consequently identically zero. This is the Zariski-density fact needed here, with its reasoning supplied rather than assumed from the textbook.

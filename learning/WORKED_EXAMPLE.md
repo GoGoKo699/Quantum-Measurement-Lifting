@@ -74,7 +74,7 @@ Failure may destroy the unknown data. Fresh-input retries and a guarantee on one
 
 ## Binary noisy detector
 
-A qubit detector with effects $E_\pm=(I\pm\eta\,\mathbf n\cdot\boldsymbol\sigma)/2$ has unknown direction $\mathbf n$ and fixed $0<\eta<1$. Prepare the known $+X$, $+Y$ and $+Z$ states. Send each through the detector $m$ times and record its signs. The three sample means form a vector $\widehat{\mathbf b}$ that estimates $\eta\mathbf n$. If its length exceeds one, use $\widehat{\mathbf b}=\mathbf 0$ as the fixed fallback. The detector has consumed $N=3m$ calibration probes and has never touched the data qubit.
+A qubit detector with effects $E_\pm=(I\pm\eta \mathbf n\cdot\boldsymbol\sigma)/2$ has unknown direction $\mathbf n$ and fixed $0<\eta<1$. Prepare the known $+X$, $+Y$ and $+Z$ states. Send each through the detector $m$ times and record its signs. The three sample means form a vector $\widehat{\mathbf b}$ that estimates $\eta\mathbf n$. If its length exceeds one, use $\widehat{\mathbf b}=\mathbf 0$ as the fixed fallback. The detector has consumed $N=3m$ calibration probes and has never touched the data qubit.
 
 For nonzero $\widehat{\mathbf b}$, change the data basis to the eigenbasis of $\widehat{\mathbf b}\cdot\boldsymbol\sigma$. On a fresh label ancilla initialized to $|0\rangle$, apply $R_y(2\arccos\sqrt{q_j})$ controlled by data eigenstate $j$, where $q_0=(1+|\widehat{\mathbf b}|)/2$ and $q_1=(1-|\widehat{\mathbf b}|)/2$. A measurement of the ancilla now gives $+$ for label state $|0\rangle$ and $-$ for $|1\rangle$. Undo the basis change on the data. If $\widehat{\mathbf b}=\mathbf 0$, use a fair ancilla and leave the data alone. The two Kraus matrices in the data basis are exactly the square roots of the fitted effects.
 
@@ -82,8 +82,8 @@ To see why the noise matters, take $\mathbf n$ along $Z$ and supply $(|00\rangle
 
 ```math
 \frac{1}{\sqrt 2}
-\left(\sqrt{\frac{1+\eta}{2}}\,|00\rangle+
-      \sqrt{\frac{1-\eta}{2}}\,|11\rangle\right).
+\left(\sqrt{\frac{1+\eta}{2}} |00\rangle+
+      \sqrt{\frac{1-\eta}{2}} |11\rangle\right).
 ```
 
 At $\eta<1$ this branch retains off-diagonal coherence with the reference. A sharp measurement followed by relabelling would reproduce the same label probabilities while destroying that coherence.
