@@ -29,10 +29,10 @@ This step controls its degree. No assumption that the success probability is con
 
 ## Complexifying the identity
 
-Put $`T=Z^T`$. On the unitary group, $`T=U^\dagger`$ and $`P_a=T^{-1}E_aT`$. Therefore
+Put $`T=Z^T`$. On the unitary group, $`T=U^\dagger`$ and $`P_a=T^{-1}E_aT`$. This gives the polynomial identity (1) below.
 
 ```math
-\det(T)K_h(Z)=c_h(Z)\mathrm{adj}(T)E_aT. \tag{1}
+\det(T)K_h(Z)=c_h(Z)\mathrm{adj}(T)E_aT.
 ```
 
 Both sides are polynomial matrices in the entries of $`T`$. To extend (1) beyond unitaries, take a real basis $`H_1,\ldots,H_{d^2}`$ of Hermitian matrices; it is also a complex basis of all matrices. A complex polynomial vanishing on unitaries makes
