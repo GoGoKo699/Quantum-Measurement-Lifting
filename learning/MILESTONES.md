@@ -425,31 +425,31 @@ The sole educational anchor is [Watrous (2018)](WATROUS_BRIDGE.md). Primary pape
 **Sources:** [unsharp proof](../science/boundaries.md#full-rank-unsharp-effects-a-different-exact-problem); Watrous §2.2.2.
 
 <a id="m29"></a>
-## M29 — Costs and closest-work differences
+## M29 — Calibrating one noisy detector
 
 **Phase:** Narrative / innovation.
 
-**Central question:** What is left after every supplied resource and inherited ingredient is stated?
+**Central question:** Why can calibration yield inverse-query error on one unknown data input?
 
-**Understanding target:** Account for calls, registers, known controls, heralding and fresh-input retries; distinguish destructive lifting from unitary conjugation, classical measurement retrieval and instrument simulation.
+**Understanding target:** Reconstruct effects from known probes and implement their square-root instrument. Explain the positivity fallback and show why the first-order error cancels in the averaged physical map.
 
-**Dependencies:** [M22](#m22), [M27](#m27), [M28](#m28)
+**Dependencies:** [M02](#m02), [M05](#m05), [M07](#m07), [M28](#m28)
 
-**Connection and story role:** Resource accounting and attribution prevent a formal interface conversion from being misreported as an efficient practical upgrade.
+**Connection and story role:** The calibration circuit leaves the data available for one known interaction. It gives an attainable approximation rate after the exact support obstruction.
 
-**Sources:** [boundaries](../science/boundaries.md); [related work](../references/RELATED_WORK.md).
+**Sources:** [calibration and error](../science/approximate-lifting.md#calibrate-before-acting-on-the-data), [qubit circuit](WORKED_EXAMPLE.md#binary-noisy-detector), Watrous §3.3.2.
 
 <a id="m30"></a>
-## M30 — Global synthesis
+## M30 — Why rare heralding cannot improve the rate
 
 **Phase:** Narrative / innovation.
 
-**Central question:** What has been established, and which questions remain separate?
+**Central question:** Can an adaptive processor get smaller conditional errors by accepting fewer runs?
 
-**Understanding target:** Give one connected account of the exact threshold, attaining protocol, degenerate coherence, adaptive converse and unsharp boundary; separate proved onset from unknown success optima, approximation and implementation efficiency.
+**Understanding target:** Represent a noisy call by a classical random program, bound the ideal Choi-ray spread conditional on every program record and use positivity to cancel the average success weight. Compare the resulting fixed-noise order with the exact projective threshold and its separate success-probability question.
 
-**Dependencies:** [M27](#m27), [M28](#m28), [M29](#m29)
+**Dependencies:** [M08](#m08), [M27](#m27), [M28](#m28), [M29](#m29)
 
-**Connection and story role:** The final milestone joins the whole story without adding an unproved extension or relying on a development diary.
+**Connection and story role:** The converse determines the optimal order reached by the calibration circuit. Its fixed-noise assumption explains why it leaves the noiseless endpoint open to the separate exact construction.
 
-**Sources:** [scientific overview](../science/README.md); [model](../science/model.md); [scope](../science/boundaries.md).
+**Sources:** [heralded converse](../science/approximate-lifting.md#converse-under-arbitrary-heralding), [exact model](../science/model.md), [comparison](../references/RELATED_WORK.md#approximate-lifting-at-fixed-noise).

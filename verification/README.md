@@ -15,6 +15,7 @@ The pinned numerical dependency is NumPy 2.3.5. The furnishing run used Python 3
 |---|---|---|
 | `check_cofactor.py` | Cofactor/sector identity over all hidden histories for binary partitions in dimensions two through four; singular witness in dimensions two through six | Finite identities, not a proof of universal divisibility |
 | `check_full_channel.py` | 36 physical-circuit cases: two seeded bases, both control normalizations, nine dimension/rank choices | Ideal finite floating-point calculations |
+| `check_approximate_lifting.py` | Three configured qubit circuits, eight averaged calibration channels and 21 posterior spectral comparisons | Finite Choi and posterior checks |
 | `check_repository.py` | Exactly 30 ordered milestones, 12/18 phases, required fields and backward dependencies, local links/anchors, source-math delimiter hygiene and essential files | Does not verify pixels, mathematical truth or external-link availability |
 | `run_all.py` | Executes the complete suite and retains JSON/stdout records | No independent expert certification |
 
@@ -22,7 +23,9 @@ The full-channel implementation constructs the routing tensor directly from sing
 
 The rank choices are: dimension two, ranks 1+1 and 2; dimension three, ranks 1+2 and 1+1+1; dimension four, ranks 1+3, 2+2, 1+1+2, 1+1+1+1 and 4. One-outcome cases test the construction's consistency only; the lower-bound theorem excludes them.
 
-The numerical tolerance is $2\times10^{-11}$. The documented run's largest full-channel Choi residual was below $5\times10^{-16}$, and its largest isometry residual was below $4\times10^{-16}$. Last-bit values may differ across platforms. Expected output ends with `PASS: all local checks`; this is not an assertion about future runs.
+The numerical tolerance is $`2\times10^{-11}`$. The documented run's largest full-channel Choi residual was below $`5\times10^{-16}`$, and its largest isometry residual was below $`4\times10^{-16}`$. Last-bit values may differ across platforms. Expected output ends with `PASS: all local checks`; this is not an assertion about future runs.
+
+The approximate-lifting script enumerates all triples of binomial calibration counts for two qubit orientations at $`N=36,72,144,288`$. For each triple, it constructs the labelled Choi blocks of the known square-root circuit, including the fallback for a nonphysical estimate. It compares the averaged channel and the target on the normalized maximally entangled input. A separate check integrates the posterior Choi rays on the circle, then verifies their spectral deficit for a range of concentrations. The full theorem uses the analytic diamond bound and the recordwise argument in [approximate lifting](../science/approximate-lifting.md).
 
 ## Analytical review boundary
 
