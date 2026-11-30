@@ -71,3 +71,21 @@ accepted outcome 0 returns exactly $|\Psi\rangle$ after normalization. A fine-ba
 Two and four are the exact onset call counts for these dimensions, not merely the sizes of convenient constructions. The [converse](../science/converse.md) rules out fewer calls even with adaptive processing. The examples do not establish that $1/2$ or $1/8$ are optimal success probabilities.
 
 Failure may destroy the unknown data. Fresh-input retries and a guarantee on one irreplaceable input are different tasks. The [resource account](../science/boundaries.md) keeps that distinction explicit.
+
+## Binary noisy detector
+
+A qubit detector with effects $E_\pm=(I\pm\eta\,\mathbf n\cdot\boldsymbol\sigma)/2$ has unknown direction $\mathbf n$ and fixed $0<\eta<1$. Prepare the known $+X$, $+Y$ and $+Z$ states. Send each through the detector $m$ times and record its signs. The three sample means form a vector $\widehat{\mathbf b}$ that estimates $\eta\mathbf n$. If its length exceeds one, use $\widehat{\mathbf b}=\mathbf 0$ as the fixed fallback. The detector has consumed $N=3m$ calibration probes and has never touched the data qubit.
+
+For nonzero $\widehat{\mathbf b}$, change the data basis to the eigenbasis of $\widehat{\mathbf b}\cdot\boldsymbol\sigma$. On a fresh label ancilla initialized to $|0\rangle$, apply $R_y(2\arccos\sqrt{q_j})$ controlled by data eigenstate $j$, where $q_0=(1+|\widehat{\mathbf b}|)/2$ and $q_1=(1-|\widehat{\mathbf b}|)/2$. A measurement of the ancilla now gives $+$ for label state $|0\rangle$ and $-$ for $|1\rangle$. Undo the basis change on the data. If $\widehat{\mathbf b}=\mathbf 0$, use a fair ancilla and leave the data alone. The two Kraus matrices in the data basis are exactly the square roots of the fitted effects.
+
+To see why the noise matters, take $\mathbf n$ along $Z$ and supply $(|00\rangle+|11\rangle)/\sqrt 2$ on the data and reference. The ideal $+$ branch produces the unnormalized ket
+
+```math
+\frac{1}{\sqrt 2}
+\left(\sqrt{\frac{1+\eta}{2}}\,|00\rangle+
+      \sqrt{\frac{1-\eta}{2}}\,|11\rangle\right).
+```
+
+At $\eta<1$ this branch retains off-diagonal coherence with the reference. A sharp measurement followed by relabelling would reproduce the same label probabilities while destroying that coherence.
+
+For a reproducible benchmark at $\eta=0.65$, the three sign counts have independent binomial laws. The verifier forms the complete labelled Choi matrix for each count triple and averages those matrices over the exact probabilities. For the direction $(1,2,2)/3$, the normalized full Choi trace errors are about $0.183$, $0.0813$, $0.0447$ and $0.0228$ at $N=36,72,144,288$, respectively. This checks the averaged circuit on a data-reference input. The [inverse-query theorem](../science/approximate-lifting.md) compares every input and every direction in diamond norm.

@@ -1,9 +1,10 @@
 # Quantum Measurement Lifting
 
-Question: exact conversion of an unknown destructive PVM channel into its canonical Lüders instrument.
+Question: reconstruct the canonical Lüders instrument from an unknown destructive detector.
 
 Story route: README.md -> science/README.md -> learning/WORKED_EXAMPLE.md.
-Theorem route: science/model.md -> science/construction.md -> science/converse.md -> science/boundaries.md.
+Exact theorem route: science/model.md -> science/construction.md -> science/converse.md -> science/boundaries.md.
+Approximate theorem and calibration circuit: science/approximate-lifting.md.
 Study route: learning/README.md -> learning/WATROUS_BRIDGE.md -> learning/MILESTONES.md.
 Reproduction route: verification/README.md -> verification/run_all.py.
 Attribution: references/RELATED_WORK.md and references/references.bib.
@@ -17,7 +18,8 @@ Preserve these distinctions:
 - The exact onset is d calls for every nontrivial rank partition, even binary; the trivial one-outcome case is zero calls.
 - The probabilities 1/d^2 and 1/(d r_max) are constructions, not success-probability optima.
 - Coherence within degenerate sectors and with references is required.
-- The full-rank no-go is exact and family-dependent, not an approximate impossibility.
+- For a fixed full-rank unitary orbit with a nonscalar effect, the optimal worst-case relative diamond error is Theta(1/N), even with arbitrarily small positive success. Constants depend on the orbit and dimension.
+- The deterministic calibration circuit holds the single unknown input untouched and discards its calibration record when returning the labelled quantum output.
 - Failure may consume the input. Fresh-input retry costs are not same-input recovery.
 - Known singlet preparation, routing and workspace are resources, not an efficient fault-tolerant implementation claim.
 - Finite numerical and repository checks supplement proofs; local checks do not certify hosted rendering or publication priority.

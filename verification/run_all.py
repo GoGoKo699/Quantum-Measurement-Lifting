@@ -7,6 +7,7 @@ import platform
 from datetime import datetime, timezone
 from pathlib import Path
 import numpy as np
+import check_approximate_lifting
 import check_cofactor
 import check_full_channel
 import check_repository
@@ -16,6 +17,7 @@ def main() -> None:
     output=root/'verification/output'
     output.mkdir(exist_ok=True)
     results={'cofactor':check_cofactor.run(),'full_channel':check_full_channel.run(),
+             'approximate_lifting':check_approximate_lifting.run(),
              'repository':check_repository.run()}
     hashes={p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()
             for p in root.rglob('*') if p.is_file() and '.git' not in p.parts

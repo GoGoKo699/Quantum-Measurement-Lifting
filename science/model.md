@@ -6,7 +6,7 @@ Let $d\ge2$ and let $P=\{P_a:a\in\mathcal A\}$ be a finite projective resolution
 
 ```math
 \mathcal M_P(\rho)
-=\sum_{a\in\mathcal A}\operatorname{Tr}(P_a\rho)
+=\sum_{a\in\mathcal A}\mathrm{Tr}(P_a\rho)
 |a\rangle\langle a|.
 ```
 
@@ -31,23 +31,23 @@ This target is determined by the measurement effects. It does not identify a phy
 ```math
 p(P)=\frac{1}{d\,r_{\max}(P)},
 \qquad
-r_{\max}(P)=\max_a\operatorname{rank}P_a.
+r_{\max}(P)=\max_a\mathrm{rank}\,P_a.
 ```
 
 A fixed-normalization version instead achieves $p=1/d^2$ for every PVM. Thus $N_{\min}=d$ for every nontrivial fixed rank partition, including every binary partition. The lower bound still holds when the ranks are known; the construction does not require them. A one-outcome PVM is the identity instrument and needs zero calls.
 
-The theorem is about the first possible nonzero exact success. It does not optimize the success probability or establish an approximate-error lower bound. [Construction](construction.md) and [converse](converse.md) give the two directions under the same access model.
+The theorem identifies the first possible nonzero exact success. [Construction](construction.md) and [converse](converse.md) give the two directions under the same access model. [Approximate lifting](approximate-lifting.md) treats the distinct fixed-noise problem for a full-rank detector.
 
 ## Matrix and Choi conventions
 
 For a matrix $A$ from input to output, define
 
 ```math
-\operatorname{vec}(A)=\sum_{b,x}A_{bx}|b\rangle\otimes|x\rangle,
+\mathrm{vec}(A)=\sum_{b,x}A_{bx}|b\rangle\otimes|x\rangle,
 \qquad
 J(\Phi)=\sum_{x,y}\Phi(|x\rangle\langle y|)\otimes|x\rangle\langle y|.
 ```
 
-Output is the first tensor factor. Choi matrices are unnormalized: a channel with $d$-dimensional input has Choi trace $d$. For a one-Kraus map, $J(A\,\cdot\,A^\dagger)=\operatorname{vec}(A)\operatorname{vec}(A)^\dagger$. Therefore an accepted Lüders branch has Choi rank one even if $P_a$ has rank greater than one. The branch Choi trace is $p(P)\operatorname{rank}P_a$, not the total success probability.
+Output is the first tensor factor. Choi matrices are unnormalized: a channel with $d$-dimensional input has Choi trace $d$. For a one-Kraus map, $J(A\,\cdot\,A^\dagger)=\mathrm{vec}(A)\mathrm{vec}(A)^\dagger$. Therefore an accepted Lüders branch has Choi rank one even if $P_a$ has rank greater than one. The branch Choi trace is $p(P)\mathrm{rank}\,P_a$, not the total success probability.
 
 We use $A^\dagger$ for adjoint, $A^T$ for transpose and $\overline A$ for entrywise conjugation. These distinctions are essential in the cofactor proof. The [Watrous bridge](../learning/WATROUS_BRIDGE.md) gives the source-to-project dictionary.

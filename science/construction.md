@@ -6,7 +6,7 @@ Prepare the normalized $d$-qudit state
 
 ```math
 |\epsilon_d\rangle
-=\frac1{\sqrt{d!}}\sum_{\pi\in S_d}\operatorname{sgn}(\pi)
+=\frac1{\sqrt{d!}}\sum_{\pi\in S_d}\mathrm{sgn}(\pi)
 |\pi(1),\ldots,\pi(d)\rangle.
 ```
 

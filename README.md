@@ -27,9 +27,14 @@ where $r_{\max}(P)$ is the largest projector rank. The protocol needs neither th
 | Can classical-output access supply the quantum update? | An antisymmetric state and coherent routing give an exact heralded instrument | [Construction](science/construction.md) |
 | Can adaptation use fewer calls? | No nonzero exact universal success below the dimension threshold, even for binary measurements | [Converse](science/converse.md) |
 | What changes for full-rank effects? | Varying canonical update rays cannot be lifted exactly by any finite-call processor | [Exactness boundary](science/boundaries.md) |
+| How well can we approximate the update of a noisy detector? | At fixed full-rank noise the worst-case diamond error is $\Theta(1/N)$, even allowing arbitrarily rare heralding | [Approximate lifting](science/approximate-lifting.md) |
 | What is preserved inside a degenerate sector? | The complete projected state, rather than fine-basis dephasing | [Worked examples](learning/WORKED_EXAMPLE.md) |
 
 The supplied detector need not physically use the Lüders update. The target is the canonical instrument determined by its effects, not reconstruction of inaccessible internal back-action.
+
+## Lift a full-rank detector
+
+Use $N$ calls to the detector on known probe states. Reconstruct its effects from the outcome frequencies, then implement their square-root instrument with a known unitary and a measured label ancilla. The unknown input stays untouched during calibration. The compiled circuit returns a label and quantum output on every run. Averaging over the calibration record gives a reference-sensitive error of order $1/N$ for fixed dimension and a positive spectral margin. On a fixed full-rank unitary orbit with a nonscalar effect, the matching converse applies even to adaptive processors with quantum memory and vanishing success probability. See the [qubit circuit and example](learning/WORKED_EXAMPLE.md#binary-noisy-detector).
 
 ## Read and learn
 
@@ -48,11 +53,11 @@ python -m pip install -r verification/requirements.txt
 python verification/run_all.py
 ```
 
-The [verification guide](verification/README.md) explains each check and its limits. The suite constructs the physical routing isometry, enumerates hidden measurement histories, tests both filters, compares complete Choi maps and checks reference coherence in dimensions two through four. It also checks the cofactor identity, the converse's singular-matrix witness, learning dependencies and local links. General claims follow from the written proofs, not the finite tests.
+The [verification guide](verification/README.md) explains the finite checks. The suite tests routing, hidden histories and complete Choi maps in dimensions two through four. It also enumerates noisy qubit calibration records and checks the posterior spectral bound used in the approximate converse.
 
 ## Scope
 
-The device is an ideal memoryless PVM. Known quantum controls, singlet preparation and workspace are available and explicitly identified. For $d=2^n$, the query count is exponential in the number of input qubits. Failure can destroy the input; repeating the protocol does not automatically amplify success on the same unknown state. Optimal success probability, constant-success query complexity, approximate lifting and efficient gate synthesis are not established.
+The exact onset uses ideal memoryless PVMs, known quantum controls and a singlet. For $d=2^n$, that query count is exponential in the number of input qubits. Exact-protocol failure can consume the input. The optimal exact success probability and joint dependence of approximate error on dimension and detector noise remain open.
 
 ## Purpose and contact
 

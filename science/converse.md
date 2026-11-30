@@ -13,16 +13,16 @@ Classical adaptation chooses which known tensors occur along a resolved history;
 For an accepted label $a$, complete-map exactness gives
 
 ```math
-\sum_h\operatorname{vec}(K_h(U))\operatorname{vec}(K_h(U))^\dagger
-=p(U)\operatorname{vec}(P_a(U))\operatorname{vec}(P_a(U))^\dagger.
+\sum_h\mathrm{vec}(K_h(U))\mathrm{vec}(K_h(U))^\dagger
+=p(U)\mathrm{vec}(P_a(U))\mathrm{vec}(P_a(U))^\dagger.
 ```
 
-The right side has rank at most one. For any vector orthogonal to $\operatorname{vec}(P_a)$, its quadratic form on the left is a sum of nonnegative squared overlaps, so every overlap must vanish. Thus each history satisfies $K_h(U)=c_h(U)P_a(U)$, also at points where the accepted map vanishes.
+The right side has rank at most one. For any vector orthogonal to $\mathrm{vec}(P_a)$, its quadratic form on the left is a sum of nonnegative squared overlaps, so every overlap must vanish. Thus each history satisfies $K_h(U)=c_h(U)P_a(U)$, also at points where the accepted map vanishes.
 
-Because $r_a=\operatorname{Tr}P_a$ is fixed and positive, the proportionality scalar can be chosen as the polynomial
+Because $r_a=\mathrm{Tr}\,P_a$ is fixed and positive, the proportionality scalar can be chosen as the polynomial
 
 ```math
-c_h(Z)=\frac{\operatorname{Tr}K_h(Z)}{r_a}.
+c_h(Z)=\frac{\mathrm{Tr}\,K_h(Z)}{r_a}.
 ```
 
 This step controls its degree. No assumption that the success probability is constant on the unitary orbit is needed.
@@ -32,7 +32,7 @@ This step controls its degree. No assumption that the success probability is con
 Put $T=Z^T$. On the unitary group, $T=U^\dagger$ and $P_a=T^{-1}E_aT$. Therefore
 
 ```math
-\det(T)K_h(Z)=c_h(Z)\operatorname{adj}(T)E_aT. \tag{1}
+\det(T)K_h(Z)=c_h(Z)\mathrm{adj}(T)E_aT. \tag{1}
 ```
 
 Both sides are polynomial matrices in the entries of $T$. To extend (1) beyond unitaries, take a real basis $H_1,\ldots,H_{d^2}$ of Hermitian matrices; it is also a complex basis of all matrices. A complex polynomial vanishing on unitaries makes
@@ -47,7 +47,7 @@ vanish for real $z$ near zero. Repeated application of the one-variable holomorp
 
 The generic determinant is irreducible in the polynomial ring $\mathbb C[T_{ij}]$. One proof uses the rank-deficient variety: every matrix of rank at most $d-1$ factors as $AB$ with inner dimension $d-1$, so this variety is the closure of a polynomial image of an irreducible affine space and is irreducible. Its determinant has multiplicity one, because its gradient has a nonzero cofactor at a rank-$d-1$ point. Thus the determinant polynomial is irreducible; in this unique-factorization ring it is prime.
 
-For $0<r_a<d$, some entry of $F_a(T)=\operatorname{adj}(T)E_aT$ is not divisible by $\det T$. Choose one coordinate inside sector $a$ and one outside. Put the block
+For $0<r_a<d$, some entry of $F_a(T)=\mathrm{adj}(T)E_aT$ is not divisible by $\det T$. Choose one coordinate inside sector $a$ and one outside. Put the block
 
 ```math
 T_{\{i,j\}}=\begin{pmatrix}1&1\\1&1\end{pmatrix}
