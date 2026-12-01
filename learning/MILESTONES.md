@@ -446,10 +446,10 @@ The sole educational anchor is [Watrous (2018)](WATROUS_BRIDGE.md). Primary pape
 
 **Central question:** Can an adaptive processor get smaller conditional errors by accepting fewer runs?
 
-**Understanding target:** Represent a noisy call by a classical random program, bound the ideal Choi-ray spread conditional on every program record and use positivity to cancel the average success weight. Compare the resulting fixed-noise order with the exact projective threshold and its separate success-probability question.
+**Understanding target:** Represent a noisy call by a classical random program, bound the ideal Choi-ray spread conditional on every program record and use positivity to cancel the average success weight. Compare the fixed-noise law with the fixed-budget limit of small report error. Explain why a weighted routing filter achieves linear error once the budget reaches the projective threshold.
 
 **Dependencies:** [M08](#m08), [M27](#m27), [M28](#m28), [M29](#m29)
 
-**Connection and story role:** The converse determines the optimal order reached by the calibration circuit. Its fixed-noise assumption explains why it leaves the noiseless endpoint open to the separate exact construction.
+**Connection and story role:** The converse determines the optimal order reached by calibration at fixed noise. Close to a sharp detector, the determinant argument keeps the error positive below the threshold. The routing weights retain the small square-root amplitude once the budget reaches that threshold.
 
-**Sources:** [heralded converse](../science/approximate-lifting.md#converse-under-arbitrary-heralding), [exact model](../science/model.md), [comparison](../references/RELATED_WORK.md#approximate-lifting-at-fixed-noise).
+**Sources:** [heralded converse](../science/approximate-lifting.md#converse-under-arbitrary-heralding), [near-projective theorem](../science/near-projective.md), [two-call example](WORKED_EXAMPLE.md#two-calls-close-to-a-sharp-qubit-detector).

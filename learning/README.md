@@ -4,10 +4,10 @@
 
 Begin with the [worked experiment](WORKED_EXAMPLE.md): what enters a destructive detector, what the retained output must do, and why correct probabilities alone are insufficient. The [Watrous bridge](WATROUS_BRIDGE.md) then identifies the exact textbook sections and notation needed for the project.
 
-Follow [M01–M30](MILESTONES.md) in order for a connected route. M01–M12 supply the background. M13–M27 build the exact construction and adaptive converse. M28–M30 study full-rank noise, the calibration circuit and its attainable error even under rare heralding.
+Follow [M01–M30](MILESTONES.md) in order for a connected route. M01–M12 supply the background. M13–M27 build the exact construction and adaptive converse. M28–M30 study full-rank noise, calibration, and how the query threshold controls the error close to a sharp detector.
 
 Each milestone states a central question, an understanding target, dependencies, a conceptual connection and canonical source pointers. These are shared scientific targets, not a record of any learner's progress or a personal testing protocol.
 
-Watrous supplies the language of effects, instruments, Choi maps and channel distances. The project works through the cofactor construction, the adaptive exact converse and the fixed-noise approximation law. Primary research citations document the scientific precedents.
+Watrous supplies the language of effects, instruments, Choi maps and channel distances. The [two-call example](WORKED_EXAMPLE.md#two-calls-close-to-a-sharp-qubit-detector) uses those tools to compare the weighted and unmodified routing filters at the same query budget. Primary research citations document the scientific precedents.
 
 For the direct proof route, use the [scientific overview](../science/README.md). For actual finite calculations and their limitations, use [verification](../verification/README.md).

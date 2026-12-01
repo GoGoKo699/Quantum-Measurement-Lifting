@@ -39,4 +39,6 @@ Third, Choi positivity makes exactness a branchwise constraint. Destructive orac
 
 The [exact boundaries](../science/boundaries.md) use CP order to compare full-rank destructive channels. The [approximation proof](../science/approximate-lifting.md) instead bounds the positive accepted Choi mass outside the ideal ray. Use Watrous §2.2.2 to convert the accepted map to a Choi operator and §3.3.2 to bound its normalized Choi error by the channel error. The detector simulation, conditional ray bound and averaging argument are developed in the project.
 
+For [near-projective lifting](../science/near-projective.md), compare the square-root Kraus operator with the sharp projector on a data-reference input. The small eigenvalue of the noisy effect appears as a square-root amplitude in the Choi vector. A filter that retains this amplitude reduces the error order. The same Choi convention converts the remaining orientation spread into a converse even after heralding.
+
 Use the [milestone map](MILESTONES.md) to connect these bridges, rather than reading the book cover to cover.

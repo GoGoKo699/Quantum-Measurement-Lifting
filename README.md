@@ -28,6 +28,7 @@ where $`r_{\max}(P)`$ is the largest projector rank. The protocol needs neither 
 | Can adaptation use fewer calls? | No nonzero exact universal success below the dimension threshold, even for binary measurements | [Converse](science/converse.md) |
 | What changes for full-rank effects? | Varying canonical update rays cannot be lifted exactly by any finite-call processor | [Exactness boundary](science/boundaries.md) |
 | How well can we approximate the update of a noisy detector? | At fixed full-rank noise the worst-case diamond error is $`\Theta(1/N)`$, even allowing arbitrarily rare heralding | [Approximate lifting](science/approximate-lifting.md) |
+| How does small report noise change the query threshold? | At fixed dimension and call budget the error has a positive floor below $`d`$ calls. A weighted filter gives the optimal linear order in the report replacement rate from $`d`$ calls onward. | [Near-projective onset](science/near-projective.md) |
 | What is preserved inside a degenerate sector? | The complete projected state, rather than fine-basis dephasing | [Worked examples](learning/WORKED_EXAMPLE.md) |
 
 The supplied detector need not physically use the Lüders update. The target is the canonical instrument determined by its effects, not reconstruction of inaccessible internal back-action.
@@ -35,6 +36,8 @@ The supplied detector need not physically use the Lüders update. The target is 
 ## Lift a full-rank detector
 
 Use $`N`$ calls to the detector on known probe states. Reconstruct its effects from the outcome frequencies, then implement their square-root instrument with a known unitary and a measured label ancilla. The unknown input stays untouched during calibration. The compiled circuit returns a label and quantum output on every run. Averaging over the calibration record gives a reference-sensitive error of order $`1/N`$ for fixed dimension and a positive spectral margin. On a fixed full-rank unitary orbit with a nonscalar effect, the matching converse applies even to adaptive processors with quantum memory and vanishing success probability. See the [qubit circuit and example](learning/WORKED_EXAMPLE.md#binary-noisy-detector).
+
+Close to a projective detector, suppose each report is independently replaced with known probability $`\nu`$ by a label drawn according to the supplied rank fractions. Weight the existing singlet routing filter by the square roots of those known report probabilities. The $`d`$-call circuit has a positive success floor and error of order $`\nu`$ for every fixed rank partition. The unmodified filter has error of order $`\sqrt{\nu}`$. A two-call qubit circuit has exactly input-independent success approaching $`1/2`$. See the [onset theorem](science/near-projective.md) and [two-call example](learning/WORKED_EXAMPLE.md#two-calls-close-to-a-sharp-qubit-detector).
 
 ## Read and learn
 
@@ -53,11 +56,11 @@ python -m pip install -r verification/requirements.txt
 python verification/run_all.py
 ```
 
-The [verification guide](verification/README.md) explains the finite checks. The suite tests routing, hidden histories and complete Choi maps in dimensions two through four. It also enumerates noisy qubit calibration records and checks the posterior spectral bound used in the approximate converse.
+The [verification guide](verification/README.md) explains the finite checks. The suite tests routing, hidden histories and complete Choi maps in dimensions two through four. It also enumerates noisy qubit calibration and routing records, and checks posterior spectral bounds for the fixed-noise and near-projective converses.
 
 ## Scope
 
-The exact onset uses ideal memoryless PVMs, known quantum controls and a singlet. For $`d=2^n`$, that query count is exponential in the number of input qubits. Exact-protocol failure can consume the input. The optimal exact success probability and joint dependence of approximate error on dimension and detector noise remain open.
+The exact onset uses ideal memoryless PVMs, known quantum controls and a singlet. For $`d=2^n`$, that query count is exponential in the number of input qubits. A failed routing attempt can consume the input. The optimal exact success probability and the joint scaling when dimension, noise and call budget vary remain open.
 
 ## Purpose and contact
 

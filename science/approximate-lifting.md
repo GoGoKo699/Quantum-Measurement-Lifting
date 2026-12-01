@@ -23,7 +23,7 @@ The diamond norm is unhalved. For constant success probability across inputs thi
 
 **Theorem.** For a fixed orbit as above, the least achievable worst-case error is $`\Theta_E(1/N)`$ as $`N`$ grows. The deterministic upper bound uses known probe states and a known-operation calibration circuit. The lower bound permits coherent memory, adaptive calls, input-dependent accepted effects under the same relative-map guarantee, and arbitrarily small positive $`p_U`$. The constants may depend on the labelled effects and the dimension.
 
-For example, $`E_a(U)=\eta P_a(U)+(1-\eta)r_a I/d`$, where $`P_a(U)`$ is a nontrivial PVM, $`r_a`$ its rank and $`0\lt \eta\lt 1`$ fixed, satisfies the assumptions. The limit $`\eta=1`$ has a different exact query threshold and success model. The theorem does not supply constants uniform through that limit. When all the effects are scalar, the orbit is a single known instrument.
+For example, $`E_a(U)=\eta P_a(U)+(1-\eta)r_a I/d`$, where $`P_a(U)`$ is a nontrivial PVM, $`r_a`$ its rank and $`0\lt \eta\lt 1`$ fixed, satisfies the assumptions. This theorem holds $`\eta`$ fixed as the budget grows. The [near-projective theorem](near-projective.md) fixes the budget and takes $`\nu=1-\eta`$ to zero, recovering the role of the exact query threshold. When all the effects are scalar, the orbit is a single known instrument.
 
 ## Calibrate before acting on the data
 
