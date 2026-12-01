@@ -22,11 +22,12 @@ def anchors(text: str) -> set[str]:
 def run() -> dict:
     errors=[]
     required=['README.md','science/README.md','science/model.md','science/construction.md',
-              'science/converse.md','science/boundaries.md','science/approximate-lifting.md','learning/README.md',
+              'science/converse.md','science/boundaries.md','science/approximate-lifting.md',
+              'science/near-projective.md','learning/README.md',
               'learning/WATROUS_BRIDGE.md','learning/WORKED_EXAMPLE.md','learning/MILESTONES.md',
               'references/RELATED_WORK.md','references/references.bib','verification/README.md',
               'verification/requirements.txt','verification/run_all.py',
-              'verification/check_approximate_lifting.py','llms.txt']
+              'verification/check_approximate_lifting.py','verification/check_near_projective.py','llms.txt']
     for name in required:
         if not (ROOT/name).is_file(): errors.append(f'Missing {name}')
     md=list(ROOT.rglob('*.md'))

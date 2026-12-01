@@ -36,7 +36,7 @@ r_{\max}(P)=\max_a\mathrm{rank}(P_a).
 
 A fixed-normalization version instead achieves $`p=1/d^2`$ for every PVM. Thus $`N_{\min}=d`$ for every nontrivial fixed rank partition, including every binary partition. The lower bound still holds when the ranks are known; the construction does not require them. A one-outcome PVM is the identity instrument and needs zero calls.
 
-The theorem identifies the first possible nonzero exact success. [Construction](construction.md) and [converse](converse.md) give the two directions under the same access model. [Approximate lifting](approximate-lifting.md) treats the distinct fixed-noise problem for a full-rank detector.
+The theorem identifies the first possible nonzero exact success. [Construction](construction.md) and [converse](converse.md) give the two directions under the same access model. [Approximate lifting](approximate-lifting.md) lets the budget grow at fixed full-rank noise. [Near-projective lifting](near-projective.md) fixes the budget and determines the error order as a known report replacement rate tends to zero.
 
 ## Matrix and Choi conventions
 
