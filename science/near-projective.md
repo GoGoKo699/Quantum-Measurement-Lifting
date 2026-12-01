@@ -43,7 +43,7 @@ This jointly implements all accepted labels with a valid failure outcome. Indeed
 To compute the accepted map, first condition mathematically on no report being replaced. This component occurs with weight $`(1-\nu)^d`$, independent of the input. In a resolved history of the sharp detector, let $`A`$ be the matrix of barred basis columns as in the [cofactor calculation](construction.md#resolving-the-inaccessible-environment-for-the-proof). The reported label at port $`j`$ is the sector of that column. The square-root effect has eigenvalue $`W_{a r_j'}`$ in the same sector, so
 
 ```math
-\operatorname{diag}_j(W_{a r_j'})A^{\mathsf T}=A^{\mathsf T} B_a .
+\mathrm{diag}_j(W_{a r_j'})A^{\mathsf T}=A^{\mathsf T} B_a .
 ```
 
 Multiplying on the left by the cofactor matrix yields $`\det(A)B_a`$. The normalized Kraus operator is $`\det(A)B_a/(d\sqrt{d!})`$. Repeated fine indices give zero, and the $`d!`$ permutations of the basis contribute independent squared Kraus weights. Thus the full accepted labelled map is
@@ -82,7 +82,7 @@ Fix one outcome $`a`$, and let $`\Pi_{a,\nu}(U)`$ denote its normalized square-r
 
 ```math
 Q_{a,\nu}(K)=\int_{U(d)}\big\lVert
-(I-\Pi_{a,\nu}(U))\operatorname{vec}K(\overline U)
+(I-\Pi_{a,\nu}(U))\mathrm{vec}K(\overline U)
 \big\rVert_2^2\,dU.
 ```
 
