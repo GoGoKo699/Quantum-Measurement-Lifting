@@ -6,6 +6,12 @@ An unknown qubit PVM has two basis vectors $`u_0,u_1`$ and effects $`P_a=|u_a\ra
 
 The lifting protocol keeps an output register from the beginning. The desired state does not reappear from the detector's classical wire.
 
+## Match the missing singlet label
+
+Send the data qubit and one half of a singlet to the detector. If the singlet query reports $`1`$, its retained partner is in $`|u_0\rangle`$. If it reports $`0`$, the retained partner is in $`|u_1\rangle`$. Each is equally likely regardless of the basis. Accept opposite reports. For a data label $`a`$, the reference is already in the subnormalized state $`\langle u_a|\rho_{DR}|u_a\rangle_D`$. On acceptance the retained partner supplies the matching quantum state, so the joint map is $`\rho_{DR}\mapsto(P_a\otimes I_R)\rho_{DR}(P_a\otimes I_R)/2`$.
+
+Each attempt costs two queries and consumes the data. The [adaptive converse](../science/rank-one-success.md) rules out a success probability above $`1/2`$ at that budget. In dimension $`d`$, use $`d-1`$ singlet queries and compare their unique missing label to the data report.
+
 ## An explicit qubit preparation
 
 Use query qubits $`Q_1,Q_2`$, retained qubit $`B`$ and a two-level control $`C`$. Define the known singlet
@@ -68,7 +74,7 @@ accepted outcome 0 returns exactly $`|\Psi\rangle`$ after normalization. A fine-
 
 ## How the examples fit the theorem
 
-Two and four are the exact onset call counts for these dimensions, not merely the sizes of convenient constructions. The [converse](../science/converse.md) rules out fewer calls even with adaptive processing. The examples do not establish that $`1/2`$ or $`1/8`$ are optimal success probabilities.
+The [converse](../science/converse.md) rules out exact lifting below two calls for the qubit and below four calls for the four-dimensional example, even with adaptive processing. The [rank-one success theorem](../science/rank-one-success.md) makes $`1/2`$ optimal for the qubit at two calls. The $`1/8`$ degenerate-sector success is the value attained by the displayed routing circuit.
 
 Failure may destroy the unknown data. Fresh-input retries and a guarantee on one irreplaceable input are different tasks. The [resource account](../science/boundaries.md) keeps that distinction explicit.
 

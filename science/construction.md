@@ -87,3 +87,5 @@ The rule uses observed counts and never needs supplied ranks or a separate estim
 Coherent interference occurs among routing positions inside a fixed hidden history. It does not require access to, or interference between, distinct environment records. The surviving records differ only by a scalar multiplying the same projector map. That distinction explains why a destructive device can still supply the canonical quantum instrument probabilistically.
 
 The [worked examples](../learning/WORKED_EXAMPLE.md) show two calls on a qubit and a four-dimensional degenerate sector. The [full-channel test](../verification/check_full_channel.py) constructs $`V`$ directly from singlet amplitudes, rather than assuming the cofactor identity, then checks all hidden histories and complete Choi maps in small dimensions. Resource and failure costs are in [boundaries](boundaries.md).
+
+For rank-one measurements, [a simpler parallel circuit](rank-one-success.md#prepare-the-eigenstate-indicated-by-the-data-report) uses the singlet and classical label matching. It has the same $`1/d`$ success, which is optimal at the $`d`$-call budget even when feedback is available.

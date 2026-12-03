@@ -38,6 +38,8 @@ A fixed-normalization version instead achieves $`p=1/d^2`$ for every PVM. Thus $
 
 The theorem identifies the first possible nonzero exact success. [Construction](construction.md) and [converse](converse.md) give the two directions under the same access model. [Approximate lifting](approximate-lifting.md) lets the budget grow at fixed full-rank noise. [Near-projective lifting](near-projective.md) fixes the budget and determines the error order as a known report replacement rate tends to zero.
 
+**Optimal rank-one success.** If every projector has rank one, the maximum $`p(P)`$ with $`N\le d`$ is $`1/d`$ at every PVM for universally exact processors. The [success theorem](rank-one-success.md) proves the bound for general causal processing and gives a parallel construction without coherent routing.
+
 ## Matrix and Choi conventions
 
 For a matrix $`A`$ from input to output, define

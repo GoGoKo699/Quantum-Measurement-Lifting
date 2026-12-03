@@ -8,7 +8,7 @@ The sole educational anchor is **John Watrous, *The Theory of Quantum Informatio
 |---|---|---|
 | Sections 1.1.1–1.1.3 | Tensor spaces, positive operators, decompositions and norms | [Model and conventions](../science/model.md) |
 | Sections 2.1.2–2.1.3 | Density matrices, reduced states and purification | [Reference-preserving example](WORKED_EXAMPLE.md) |
-| Sections 2.2.1–2.2.2, especially Theorem 2.22 | Complete positivity; Choi, Kraus and dilation representations | [Accepted maps](../science/model.md) and [converse](../science/converse.md) |
+| Sections 2.2.1–2.2.2, especially Theorem 2.22 | Complete positivity and Choi, Kraus and dilation representations | [Accepted maps](../science/model.md) and [fixed-report normalization](../science/rank-one-success.md#fix-the-reports-without-conditioning-the-state) |
 | Sections 2.3.1–2.3.2 | Measurement effects and their channel representation; nondestructive measurements and instruments | [Destructive versus quantum output](WORKED_EXAMPLE.md) |
 | Section 3.3.2 | Completely bounded trace norm for comparing the whole labelled quantum output on one reference-entangled input | [Reference-sensitive error](../science/approximate-lifting.md#reference-sensitive-error) |
 | Section 7.1, optional | Permutation actions on tensor powers | The alternating-sign state is constructed directly in [construction](../science/construction.md) |
@@ -36,6 +36,8 @@ First, an effect specifies probabilities but not a unique physical instrument. W
 Second, the routing control creates a sum of amplitudes inside each hidden oracle history. The environment histories themselves remain an incoherent Kraus sum. Expanding the known singlet produces cofactors; their cancellation yields the entire projector, not fine-basis dephasing.
 
 Third, Choi positivity makes exactness a branchwise constraint. Destructive oracle bras then make each fine-history matrix polynomial in conjugated unknown-basis entries. The [converse](../science/converse.md) supplies the complexification and determinant-factor argument in full; these algebraic steps are not attributed to Watrous.
+
+The [optimal rank-one success proof](../science/rank-one-success.md) uses two Choi operators. The actual accepted quantum instrument has a pure Choi block for each label. For a prescribed report string, the auxiliary trace-preserving circuit keeps every query register, and its whole Choi trace is the data dimension. After the oracle bras are put back, the determinant identity fixes the norm of each accepted tensor. This lets the second Choi operator bound the success of the first.
 
 The [exact boundaries](../science/boundaries.md) use CP order to compare full-rank destructive channels. The [approximation proof](../science/approximate-lifting.md) instead bounds the positive accepted Choi mass outside the ideal ray. Use Watrous §2.2.2 to convert the accepted map to a Choi operator and §3.3.2 to bound its normalized Choi error by the channel error. The detector simulation, conditional ray bound and averaging argument are developed in the project.
 

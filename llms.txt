@@ -4,6 +4,7 @@ Question: reconstruct the canonical Lüders instrument from an unknown destructi
 
 Story route: README.md -> science/README.md -> learning/WORKED_EXAMPLE.md.
 Exact theorem route: science/model.md -> science/construction.md -> science/converse.md -> science/boundaries.md.
+Optimal rank-one success and simple singlet circuit: science/rank-one-success.md.
 Approximate theorem and calibration circuit: science/approximate-lifting.md.
 Near-projective theorem and weighted routing: science/near-projective.md.
 Study route: learning/README.md -> learning/WATROUS_BRIDGE.md -> learning/MILESTONES.md.
@@ -17,7 +18,7 @@ Preserve these distinctions:
 - The target is the canonical Lüders instrument, not arbitrary hidden physical back-action.
 - Exact success is input independent and common to all output labels. The approximate relative-map convention normalizes success on the maximally mixed input and permits input-dependent acceptance.
 - The exact onset is d calls for every nontrivial rank partition, even binary; the trivial one-outcome case is zero calls.
-- The probabilities 1/d^2 and 1/(d r_max) are constructions, not success-probability optima.
+- For rank-one PVMs at the d-call threshold, exact success 1/d is optimal even with arbitrary causal processing. The other partition-specific probabilities are attained values. The rank-one circuit uses the detector on the data and on d-1 singlet registers, with matching of the data report and the missing singlet label.
 - Coherence within degenerate sectors and with references is required.
 - For a fixed full-rank unitary orbit with a nonscalar effect, the optimal worst-case relative diamond error is Theta(1/N), even with arbitrarily small positive success. Constants depend on the orbit and dimension.
 - For known isotropic report replacement rate nu tending to zero at fixed rank partition and budget N, the optimal relative error is Theta(1) at N<d and Theta(nu) at N>=d. The d-call upper construction has a positive input-wise success floor. The two-call symmetric qubit filter has exactly input-independent success.
