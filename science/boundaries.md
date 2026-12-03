@@ -6,7 +6,9 @@ The explicit construction has $`d`$ query registers, one retained output and one
 
 There are exactly $`d`$ destructive calls per attempt. The attained probabilities are $`1/d^2`$ and $`1/(d r_{\max})`$. On independently supplied fresh inputs, repeating the same protocol until one success has mean call cost $`d/p`$: respectively $`d^3`$ and $`d^2r_{\max}`$. This accounting does not create a copy of a one-off unknown input. A failed attempt may destroy it, and there is no proved recovery of the failure branch.
 
-For a $`d=2^n`$ input, the onset is exponential in $`n`$. Optimal success at a fixed budget, constant-success call complexity and efficient singlet/routing synthesis remain open.
+The [rank-one circuit](rank-one-success.md) uses the data and $`d`$ singlet registers without a routing control, for $`d+1`$ registers of dimension $`d`$ before the calls. It attains the optimal rank-one success probability $`1/d`$ at this budget. With independent fresh inputs, repeating this circuit to success takes $`d^2`$ calls on average. In each attempt the direct data measurement consumes the input.
+
+For a $`d=2^n`$ input, the onset is exponential in $`n`$. At the onset budget the optimal rank-one success probability is $`2^{-n}`$. Optimal success for degenerate partitions or larger budgets, constant-success call complexity and efficient singlet or routing synthesis remain open here.
 
 ## Full-rank unsharp effects: a different exact problem
 

@@ -15,6 +15,7 @@ The pinned numerical dependency is NumPy 2.3.5. The furnishing run used Python 3
 |---|---|---|
 | `check_cofactor.py` | Cofactor/sector identity over all hidden histories for binary partitions in dimensions two through four; singular witness in dimensions two through six | Finite identities, not a proof of universal divisibility |
 | `check_full_channel.py` | 36 physical-circuit cases: two seeded bases, both control normalizations, nine dimension/rank choices | Ideal finite floating-point calculations |
+| `check_rank_one_success.py` | Eight rank-one singlet and determinant-tensor cases in dimensions two through five, plus three fixed-report feedback fixtures | Finite contractions and Choi checks |
 | `check_approximate_lifting.py` | Three configured qubit circuits, eight averaged calibration channels and 21 posterior spectral comparisons | Finite Choi and posterior checks |
 | `check_near_projective.py` | 12 weighted routing cases across four rank partitions, 12 constant-success qubit cases, and 15 sphere-posterior comparisons | Finite Choi and posterior checks |
 | `check_repository.py` | Exactly 30 ordered milestones, 12/18 phases, required fields and backward dependencies, local links/anchors, source-math delimiter hygiene and essential files | Does not verify pixels, mathematical truth or external-link availability |
@@ -23,6 +24,8 @@ The pinned numerical dependency is NumPy 2.3.5. The furnishing run used Python 3
 The full-channel implementation constructs the routing tensor directly from singlet permutation amplitudes. It does not use the claimed cofactor formula to generate the accepted maps. It checks the isometry, physical failure complement, each refined accepted matrix, repeated-history cancellation, complete Choi matrices and the summed success effect. Rank-two and larger sectors also receive an explicit entangled-reference test.
 
 The rank choices are: dimension two, ranks 1+1 and 2; dimension three, ranks 1+2 and 1+1+1; dimension four, ranks 1+3, 2+2, 1+1+2, 1+1+1+1 and 4. One-outcome cases test the construction's consistency only; the lower-bound theorem excludes them.
+
+The rank-one verifier prepares the singlet from alternating permutation amplitudes and contracts each ancillary detector report. It checks the accepted labelled Choi blocks and the success effect for the circuit that matches the data report to the missing ancillary label. Separately it verifies the coefficient tensor norms and their contractions on every permutation history. For the fixed-report step, it compares physical two-call feedback fixtures with the contractions obtained by preserving both query registers and feeding the same reports to the controller. The [analytic proof](../science/rank-one-success.md) establishes the normalization and converse for arbitrary causal strategies.
 
 The numerical tolerance is $`2\times10^{-11}`$. The documented run's largest full-channel Choi residual was below $`5\times10^{-16}`$, and its largest isometry residual was below $`4\times10^{-16}`$. Last-bit values may differ across platforms. Expected output ends with `PASS: all local checks`; this is not an assertion about future runs.
 

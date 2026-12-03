@@ -20,12 +20,15 @@ The lower bound allows arbitrary causal adaptation and quantum memory. A paralle
 p(P)=\frac{1}{d r_{\max}(P)},
 ```
 
-where $`r_{\max}(P)`$ is the largest projector rank. The protocol needs neither the unknown basis nor the ranks. A fixed-normalization version gives the same coefficient $`1/d^2`$ for every rank partition. These probabilities are attained values, not claimed global optima.
+where $`r_{\max}(P)`$ is the largest projector rank. The protocol needs neither the unknown basis nor the ranks. A fixed-normalization version gives the same coefficient $`1/d^2`$ for every rank partition.
+
+For rank-one measurements, **the greatest exact success probability with $`d`$ calls is $`1/d`$**. The [matching converse](science/rank-one-success.md) covers arbitrary causal adaptation. An optimal parallel circuit measures the data, measures $`d-1`$ singlet registers and accepts when the data report matches the missing singlet label. The last singlet register supplies the quantum output.
 
 | Question | Supported result | Full account |
 |---|---|---|
 | Can classical-output access supply the quantum update? | An antisymmetric state and coherent routing give an exact heralded instrument | [Construction](science/construction.md) |
 | Can adaptation use fewer calls? | No nonzero exact universal success below the dimension threshold, even for binary measurements | [Converse](science/converse.md) |
+| Can adaptation increase the rank-one success probability at the threshold? | The optimum is $`1/d`$ with $`d`$ calls | [Optimal rank-one success](science/rank-one-success.md) |
 | What changes for full-rank effects? | Varying canonical update rays cannot be lifted exactly by any finite-call processor | [Exactness boundary](science/boundaries.md) |
 | How well can we approximate the update of a noisy detector? | At fixed full-rank noise the worst-case diamond error is $`\Theta(1/N)`$, even allowing arbitrarily rare heralding | [Approximate lifting](science/approximate-lifting.md) |
 | How does small report noise change the query threshold? | At fixed dimension and call budget the error has a positive floor below $`d`$ calls. A weighted filter gives the optimal linear order in the report replacement rate from $`d`$ calls onward. | [Near-projective onset](science/near-projective.md) |
@@ -56,11 +59,11 @@ python -m pip install -r verification/requirements.txt
 python verification/run_all.py
 ```
 
-The [verification guide](verification/README.md) explains the finite checks. The suite tests routing, hidden histories and complete Choi maps in dimensions two through four. It also enumerates noisy qubit calibration and routing records, and checks posterior spectral bounds for the fixed-noise and near-projective converses.
+The [verification guide](verification/README.md) explains the finite checks. The suite tests routing, hidden histories and complete Choi maps. It checks the optimal rank-one circuit, determinant tensors and fixed-report trace normalization in small dimensions. It also enumerates noisy qubit calibration and routing records, and checks posterior spectral bounds for the fixed-noise and near-projective converses.
 
 ## Scope
 
-The exact onset uses ideal memoryless PVMs, known quantum controls and a singlet. For $`d=2^n`$, that query count is exponential in the number of input qubits. A failed routing attempt can consume the input. The optimal exact success probability and the joint scaling when dimension, noise and call budget vary remain open.
+The exact onset uses ideal memoryless PVMs, known quantum controls and a singlet. For $`d=2^n`$, the query count is exponential in the number of input qubits and the optimal rank-one success probability at that budget is $`2^{-n}`$. A failed attempt can consume the input. The optimal exact success probability for degenerate measurements or above the threshold and the joint scaling when dimension, noise and call budget vary remain open.
 
 ## Purpose and contact
 

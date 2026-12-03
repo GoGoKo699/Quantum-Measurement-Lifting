@@ -326,13 +326,13 @@ The sole educational anchor is [Watrous (2018)](WATROUS_BRIDGE.md). Primary pape
 
 **Central question:** What should a qubit or degenerate-sector test actually verify?
 
-**Understanding target:** Follow the two-call qubit experiment and rank-two reference example, then distinguish cofactor checks from full routing-isometry and Choi-map checks.
+**Understanding target:** Derive the missing-label singlet protocol for rank-one effects. Compare its two-call qubit reference output with the rank-two reference example, and explain why the latter needs a map that preserves within-sector coherence.
 
 **Dependencies:** [M18](#m18), [M20](#m20), [M21](#m21)
 
 **Connection and story role:** Concrete calculations integrate construction, probability and the quantum output requirement.
 
-**Sources:** [worked examples](WORKED_EXAMPLE.md); [verification](../verification/README.md).
+**Sources:** [worked examples](WORKED_EXAMPLE.md); [parallel rank-one circuit](../science/rank-one-success.md#prepare-the-eigenstate-indicated-by-the-data-report); [verification](../verification/README.md).
 
 <a id="m23"></a>
 ## M23 — Polynomial dependence under adaptation
@@ -395,19 +395,19 @@ The sole educational anchor is [Watrous (2018)](WATROUS_BRIDGE.md). Primary pape
 **Sources:** [determinant argument](../science/converse.md#why-a-determinant-factor-is-unavoidable).
 
 <a id="m27"></a>
-## M27 — Matching onset and binary detectors
+## M27 — Matching onset and optimal rank-one success
 
 **Phase:** Narrative / innovation.
 
-**Central question:** Why is the input dimension decisive even with one reported bit?
+**Central question:** How do the determinant and the trace budget govern exact lifting at the first permitted call count?
 
-**Understanding target:** Combine the universal lower bound with the parallel upper construction for every nontrivial rank partition; explain the one-outcome exception without changing models.
+**Understanding target:** Combine the lower bound with the parallel construction to obtain the query onset even for binary measurements. Then fix the rank-one report string in the controller, derive the tensor trace cost for a permutation history and sum over histories to bound the optimal rank-one yield.
 
-**Dependencies:** [M21](#m21), [M26](#m26)
+**Dependencies:** [M21](#m21), [M22](#m22), [M24](#m24), [M26](#m26)
 
-**Connection and story role:** The two proof routes close the exact query law and isolate its operational meaning.
+**Connection and story role:** The determinant fixes the first call count, and normalization fixes the rank-one probability once that count is reached.
 
-**Sources:** [theorem](../science/model.md#exact-query-onset); [converse](../science/converse.md).
+**Sources:** [query onset](../science/model.md#exact-query-onset); [optimal rank-one success](../science/rank-one-success.md).
 
 <a id="m28"></a>
 ## M28 — The full-rank exactness boundary

@@ -63,4 +63,6 @@ Select a nonzero entry at this singular witness. Equation (1) and primality forc
 
 All accepted histories therefore vanish when $`N\lt d`$. Together with the [parallel construction](construction.md), this proves the exact onset $`N_{\min}=d`$. Every binary partition has an inside and outside coordinate, so reporting just one classical bit does not weaken the lower bound. A one-outcome PVM is excluded: then $`E_a=I`$ and $`F_a(T)=\det(T)I`$, so the singular witness disappears, consistently with its zero-query identity target.
 
+For rank-one measurements at $`N=d`$, the determinant fixes the full coefficient tensors on permutation report strings. [Trace preservation for each fixed report string](rank-one-success.md#fix-the-reports-without-conditioning-the-state) then gives the sharp success bound $`1/d`$.
+
 This is an exact polynomial obstruction. Small-matrix witness checks validate the displayed witness, not irreducibility or the universal statement. No lower bound for approximate lifting is inferred.

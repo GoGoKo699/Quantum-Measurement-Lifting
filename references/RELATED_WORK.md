@@ -2,6 +2,14 @@
 
 The contribution is the matched exact query onset for producing the canonical Lüders instrument from ordinary destructive PVM calls, including degenerate-sector and reference coherence. The following are task-and-access comparisons, not an exhaustive priority certificate. Primary-source records and the closest statements were rechecked on 7 November 2026 (Singapore time).
 
+## Exact rank-one success at the query threshold
+
+The [success theorem](../science/rank-one-success.md) fixes the greatest exact success probability at the first allowed query budget for rank-one PVMs. Its new step is a trace bound on the accepted tensors after fixing the classical reports in an arbitrary causal processor. The determinant argument for the query onset already controls their polynomial form. At the minimum degree that form also fixes their norm, which lets the counterfactual Choi trace control the success weight.
+
+A. Bisio, G. M. D'Ariano, P. Perinotti and M. Sedlák, *Cloning of a quantum measurement*, Physical Review A **84**, 042330 (2011), [arXiv:1103.5709](https://arxiv.org/abs/1103.5709), [DOI](https://doi.org/10.1103/PhysRevA.84.042330). Section III and Eqs. (7)–(9) use causal combs to optimize the fidelity of a retrieved bipartite POVM. The present target also retains a quantum output, and the exact figure being optimized is the common success weight of all Lüders components. Turoboś, Marcinkowska and Puchała also study exact heralding, but their Definition 7 applies to a stored program and to the classical-output measurement channel of Definition 2. Their one-query success formula concerns a different output map.
+
+Quintino et al. also optimize exact success under different causal constraints, with coherent unitary access and a unitary target. Here the all-causal bound follows from the destructive oracle's labelled row variables. It allows the data to participate in the calls. The parallel saturating circuit uses a singlet to produce the eigenstate associated with the data report, whose required reference map is fixed by a rank-one projector.
+
 ## Antisymmetric transformations of unknown unitaries
 
 J. Miyazaki, A. Soeda and M. Murao, *Complex conjugation supermap of unitary quantum maps and its universal implementation protocol*, Physical Review Research **1**, 013007 (2019), [arXiv:1706.03481](https://arxiv.org/abs/1706.03481), [DOI](https://doi.org/10.1103/PhysRevResearch.1.013007).
