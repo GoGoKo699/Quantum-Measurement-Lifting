@@ -12,6 +12,7 @@ import check_cofactor
 import check_full_channel
 import check_near_projective
 import check_rank_one_success
+import check_parallel_rank_success
 import check_repository
 
 def main() -> None:
@@ -20,6 +21,7 @@ def main() -> None:
     output.mkdir(exist_ok=True)
     results={'cofactor':check_cofactor.run(),'full_channel':check_full_channel.run(),
              'rank_one_success':check_rank_one_success.run(),
+             'parallel_rank_success':check_parallel_rank_success.run(),
              'approximate_lifting':check_approximate_lifting.run(),
              'near_projective':check_near_projective.run(),
              'repository':check_repository.run()}

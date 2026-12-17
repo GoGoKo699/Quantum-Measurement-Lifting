@@ -40,6 +40,8 @@ The theorem identifies the first possible nonzero exact success. [Construction](
 
 **Optimal rank-one success.** If every projector has rank one, the maximum $`p(P)`$ with $`N\le d`$ is $`1/d`$ at every PVM for universally exact processors. The [success theorem](rank-one-success.md) proves the bound for general causal processing and gives a parallel construction without coherent routing.
 
+**Optimal known-rank parallel success.** At that same threshold and with the rank partition supplied, the [parallel rank theorem](parallel-rank-success.md) gives the exact optimum for arbitrary parallel preparations, memory and report-dependent output operations. It gives a nonorthogonal-control circuit, a binary closed form and a separate upper bound for general causal processors. The adaptive optimum is not established for arbitrary degenerate partitions. The older construction remains rank-oblivious.
+
 ## Matrix and Choi conventions
 
 For a matrix $`A`$ from input to output, define
