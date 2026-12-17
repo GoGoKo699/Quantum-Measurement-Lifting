@@ -65,4 +65,6 @@ All accepted histories therefore vanish when $`N\lt d`$. Together with the [para
 
 For rank-one measurements at $`N=d`$, the determinant fixes the full coefficient tensors on permutation report strings. [Trace preservation for each fixed report string](rank-one-success.md#fix-the-reports-without-conditioning-the-state) then gives the sharp success bound $`1/d`$.
 
+For degenerate sectors, the same determinant fixes a coherent **sum** of signed routing tensors over the report positions for that sector. Its signed Gram geometry gives the [sharp rank-dependent parallel success frontier](parallel-rank-success.md), as well as a trace upper bound for arbitrary causal strategies.
+
 This is an exact polynomial obstruction. Small-matrix witness checks validate the displayed witness, not irreducibility or the universal statement. No lower bound for approximate lifting is inferred.

@@ -74,9 +74,25 @@ accepted outcome 0 returns exactly $`|\Psi\rangle`$ after normalization. A fine-
 
 ## How the examples fit the theorem
 
-The [converse](../science/converse.md) rules out exact lifting below two calls for the qubit and below four calls for the four-dimensional example, even with adaptive processing. The [rank-one success theorem](../science/rank-one-success.md) makes $`1/2`$ optimal for the qubit at two calls. The $`1/8`$ degenerate-sector success is the value attained by the displayed routing circuit.
+The [converse](../science/converse.md) rules out exact lifting below two calls for the qubit and below four calls for the four-dimensional example, even with adaptive processing. The [rank-one success theorem](../science/rank-one-success.md) makes $`1/2`$ optimal for the qubit at two calls. The $`1/8`$ degenerate-sector success is also optimal among general parallel processors with the known balanced rank partition, by the [rank-frontier theorem](../science/parallel-rank-success.md).
 
 Failure may destroy the unknown data. Fresh-input retries and a guarantee on one irreplaceable input are different tasks. The [resource account](../science/boundaries.md) keeps that distinction explicit.
+
+## Asymmetric rank example
+
+Take dimension three with known ranks 1 and 2, and unknown projectors. For any valid string of three reports, define the two indicator vectors that select the positions with each reported label. Rather than using orthogonal control states, choose known nonorthogonal states whose Gram matrix is obtained from the [parallel rank theorem](../science/parallel-rank-success.md#achieving-the-parallel-optimum).
+
+For the orthogonal-control circuit the larger sector sets the filter normalization, leading to success 1/6. With ranks 1 and 2 the binary frontier gives the following numbers:
+
+```math
+a=\frac{16}{9},\quad b=\frac59,\quad
+c=\frac{2\sqrt2}{9},\quad
+C=2a+b+2\sqrt2c=5.
+```
+
+The new accepted filter succeeds with probability 1/5 on every unknown input, returning the correct Lüders component for **both** labels. Neither procedure uses more than three detector calls. The two-variable minimization proves that no parallel processor could achieve a larger probability under the same rank promise. It does not prove that general sequential feedback cannot improve it.
+
+For a larger but still binary detector whose ranks are 1 and d−1, the old success probability is of order $`1/d^2`$; the optimized parallel filter has order $`1/d`$. This improvement concerns complete quantum updates rather than only the probability of identifying one of two labels. A failed attempt can consume the unknown input, whatever rank partition is supplied.
 
 ## Binary noisy detector
 

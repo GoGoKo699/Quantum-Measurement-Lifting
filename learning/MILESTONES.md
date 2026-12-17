@@ -395,19 +395,19 @@ The sole educational anchor is [Watrous (2018)](WATROUS_BRIDGE.md). Primary pape
 **Sources:** [determinant argument](../science/converse.md#why-a-determinant-factor-is-unavoidable).
 
 <a id="m27"></a>
-## M27 — Matching onset and optimal rank-one success
+## M27 — Matching onset and rank-dependent success
 
 **Phase:** Narrative / innovation.
 
 **Central question:** How do the determinant and the trace budget govern exact lifting at the first permitted call count?
 
-**Understanding target:** Combine the lower bound with the parallel construction to obtain the query onset even for binary measurements. Then fix the rank-one report string in the controller, derive the tensor trace cost for a permutation history and sum over histories to bound the optimal rank-one yield.
+**Understanding target:** Combine the lower bound with the parallel construction to obtain the query onset even for binary measurements. Then fix a report string in the controller, derive the tensor trace cost and bound the optimal rank-one yield. For known ranks, use the reduced Choi operator and signed routing Gram to derive the exact parallel frontier and reconstruct its nonorthogonal-control filter. Distinguish the adaptive trace upper bound from the parallel optimum.
 
 **Dependencies:** [M21](#m21), [M22](#m22), [M24](#m24), [M26](#m26)
 
-**Connection and story role:** The determinant fixes the first call count, and normalization fixes the rank-one probability once that count is reached.
+**Connection and story role:** The determinant fixes the first call count. Normalization fixes the rank-one probability, and the common preprocessor constraint fixes the optimal parallel probability for degenerate sectors. The asymmetric binary example yields an order-d improvement without sacrificing reference coherence.
 
-**Sources:** [query onset](../science/model.md#exact-query-onset); [optimal rank-one success](../science/rank-one-success.md).
+**Sources:** [query onset](../science/model.md#exact-query-onset); [optimal rank-one success](../science/rank-one-success.md); [parallel rank frontier](../science/parallel-rank-success.md), [asymmetric rank example](WORKED_EXAMPLE.md#asymmetric-rank-example).
 
 <a id="m28"></a>
 ## M28 — The full-rank exactness boundary

@@ -62,4 +62,4 @@ d\,p(P)=\sum_{h,a,k}|c_{h,a,k}|^2\le 1,
 \qquad p(P)\le\frac1d.
 ```
 
-This proves that adaptive control cannot raise the exact yield at the first available query budget. The bound concerns rank-one projective measurements with at most $`d`$ calls. The exact yield for degenerate partitions and larger query budgets remains open here.
+This proves that adaptive control cannot raise the exact yield at the first available query budget. The bound concerns rank-one projective measurements with at most $`d`$ calls. For supplied degenerate ranks, the [parallel rank theorem](parallel-rank-success.md) gives the exact parallel yield and a causal upper bound. The exact general adaptive yield for degenerate partitions and the yield above the threshold remain open here.

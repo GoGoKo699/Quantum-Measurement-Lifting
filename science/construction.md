@@ -82,6 +82,8 @@ With $`R=\max_a n_a`$, every surviving history contains each basis vector once. 
 
 The rule uses observed counts and never needs supplied ranks or a separate estimation stage. It is valid even on nonsurviving histories. The success coefficient is common to all outcomes, so conditioning on success does not distort their relative Born probabilities.
 
+If the ranks are supplied, different known control vectors can replace the orthogonal routing positions. The [optimal parallel theorem](parallel-rank-success.md) gives the matching general-rank preparation and converse. The rank-oblivious construction here is retained as a valid protocol under the weaker promise.
+
 ## Physical meaning and checks
 
 Coherent interference occurs among routing positions inside a fixed hidden history. It does not require access to, or interference between, distinct environment records. The surviving records differ only by a scalar multiplying the same projector map. That distinction explains why a destructive device can still supply the canonical quantum instrument probabilistically.
