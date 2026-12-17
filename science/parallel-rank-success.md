@@ -73,7 +73,7 @@ Here the ket notation inside the contraction denotes the hidden fine-basis vecto
 
 Consider a general accepted tensor $`F_{h,a,\ell}:D\to Q_1\cdots Q_d B`$ for fixed coarse history $`h`$, accepted label $`a`$, and resolved known-operation Kraus index $`\ell`$. It is obtained by [storing each query and fixing the controller's reports](rank-one-success.md#fix-the-reports-without-conditioning-the-state), before contracting with the hidden detector bras. For parallel processors this also follows by applying the report-dependent postprocessing to the retained memory while leaving the stored queries untouched.
 
-Exactness puts every contracted Kraus operator on the projector ray by positive Choi rank one. At degree $`d`$ the [determinant division](converse.md#why-a-determinant-factor-is-unavoidable) forces any nonzero contracted matrix to be a constant times the adjugate expression $`\operatorname{adj}(T)E_aT`$, where $`T=U^\dagger`$. This expression has degree one in every row of $`T`$. The actual contraction has row multidegree equal to the fine-index multiplicities. Repeated fine indices therefore cannot contribute. If the coarse counts are the supplied ranks, choose one compatible permutation fine history. Its $`d`$ query rows are algebraically independent variables. The polynomial identity fixes every tensor coefficient, because each monomial with one variable from each row determines a single ordered query index tuple. Comparing with the displayed cofactor contraction fixes
+Exactness puts every contracted Kraus operator on the projector ray by positive Choi rank one. At degree $`d`$ the [determinant division](converse.md#why-a-determinant-factor-is-unavoidable) forces any nonzero contracted matrix to be a constant times the adjugate expression $`\mathrm{adj}(T)E_aT`$, where $`T=U^\dagger`$. This expression has degree one in every row of $`T`$. The actual contraction has row multidegree equal to the fine-index multiplicities. Repeated fine indices therefore cannot contribute. If the coarse counts are the supplied ranks, choose one compatible permutation fine history. Its $`d`$ query rows are algebraically independent variables. The polynomial identity fixes every tensor coefficient, because each monomial with one variable from each row determines a single ordered query index tuple. Comparing with the displayed cofactor contraction fixes
 
 ```math
 F_{h,a,\ell}=\beta_{h,a,\ell}W_{S_a}
@@ -101,7 +101,7 @@ G_{ii}=1,\quad G_{ij}=-\frac1d\quad(i\ne j).
 
 For $`i=j`$, the identity wire has $`d`$ possible input indices and fixing $`b`$ leaves $`(d-1)!`$ singlet terms of squared amplitude $`1/d!`$, giving unit norm and orthogonal different $`b`$. For $`i\ne j`$, both identity-wire positions must coincide with the input index. Two nonzero alternating tensors must then contain the same set of all $`d`$ basis indices, so $`b=c`$ and the shared input index differs from $`b`$. The $`(d-1)(d-2)!`$ terms have opposite sign because moving the shared index across the intervening positions combines with the routing signs to make odd parity. This gives $`-1/d`$. In particular $`G`$ is strictly positive with eigenvalue $`1/d`$ on the common direction and $`(d+1)/d`$ on its orthogonal complement.
 
-Let $`R_S=\operatorname{Tr}_B J(W_S\cdot W_S^\dagger)`$. In an orthonormal coordinate system on the span of the $`w_{ib}`$, these vectors can be identified with $`G^{1/2}e_i\otimes e_b`$. Consequently
+Let $`R_S=\mathrm{Tr}_B J(W_S\cdot W_S^\dagger)`$. In an orthonormal coordinate system on the span of the $`w_{ib}`$, these vectors can be identified with $`G^{1/2}e_i\otimes e_b`$. Consequently
 
 ```math
 R_S=G^{1/2}u_Su_S^T G^{1/2}\otimes I_d.
@@ -145,7 +145,7 @@ Choose $`d`$ linearly independent, generally nonorthogonal, known control vector
 V=\sum_{i=1}^d|v_i\rangle_C\otimes W_i.
 ```
 
-From $`W_i^\dagger W_j=G_{ij}I_D`$ and the real matrices above, $`V^\dagger V=\operatorname{Tr}(GH)I_D=I_D`$. This is a deterministic known isometry, not an uncharged heralded preselection. It takes the unknown input and supplied clean ancillas to the query ports, retained output and control register.
+From $`W_i^\dagger W_j=G_{ij}I_D`$ and the real matrices above, $`V^\dagger V=\mathrm{Tr}(GH)I_D=I_D`$. This is a deterministic known isometry, not an uncharged heralded preselection. It takes the unknown input and supplied clean ancillas to the query ports, retained output and control register.
 
 After the ordinary destructive calls, reject all strings with invalid counts. For a valid coarse string, take filter bras satisfying
 
